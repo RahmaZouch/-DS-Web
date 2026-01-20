@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="../css/style.css">
+       <script type="text/javascript" src="../js/fichier.js"></script>
+</head>
+<body>
+     <nav class="navbar">
+    <div class="name">RZ</div>
+    <ul class="menu">
+         <li><a href="../PagesHtml/accuiel.html">Accueil</a></li>
+        <li><a href="../PagesHtml/parcours.html">Parcours</a></li>
+        <li><a href="../PagesHtml/compétences.html">Compétences</a></li>
+        <li><a href="../PagesHtml/stages.html">Stages</a></li>
+        <li><a href="../PagesHtml/formations.html">Formations</a></li>
+        <li><a href="../PagesHtml/passions.html">Passions</a></li>
+        <li><a href="../PagesHtml/quiz.html">Quiz</a></li>
+         <li><a href="../PagesHtml/témoignage.html">Témoignage</a></li>
+        <li><a class="btn-nav" href="../PagesHtml/contact.html">Contact</a></li>
+    </ul>
+</nav>
+<section class="quiz-section">
+    <div class="quiz-box">
+        <h1>Quiz <span>Web</span></h1>
+        <p>HTML • CSS • JavaScript</p>
+
+        <form id="quizForm">
+
+            <div class="question" data-correct="0">
+                <h3>1. Que signifie HTML ?</h3>
+                <label class="option"><input type="radio" name="q1" value="0"> Hyper Text Markup Language</label>
+                <label class="option"><input type="radio" name="q1" value="1"> High Text Machine Language</label>
+                <label class="option"><input type="radio" name="q1" value="2"> Hyperlinks Tool Markup Language</label>
+                <p class="bonne-reponse">✔ Réponse correcte : Hyper Text Markup Language</p>
+            </div>
+
+            <div class="question" data-correct="1">
+                <h3>2. Quelle balise HTML permet de créer un lien ?</h3>
+                <label class="option"><input type="radio" name="q2" value="0"> &lt;link&gt;</label>
+                <label class="option"><input type="radio" name="q2" value="1"> &lt;a&gt;</label>
+                <label class="option"><input type="radio" name="q2" value="2"> &lt;href&gt;</label>
+                <p class="bonne-reponse">✔ Réponse correcte : &lt;a&gt;</p>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>3. Quelle propriété CSS change la couleur du texte ?</h3>
+                <label class="option"><input type="radio" name="q3" value="0"> color</label>
+                <label class="option"><input type="radio" name="q3" value="1"> font-color</label>
+                <label class="option"><input type="radio" name="q3" value="2"> text-style</label>
+                <p class="bonne-reponse">✔ Réponse correcte : color</p>
+            </div>
+
+            <div class="question" data-correct="1">
+                <h3>4. Quelle propriété CSS est utilisée avec Flexbox pour centrer horizontalement ?</h3>
+                <label class="option"><input type="radio" name="q4" value="0"> align-items</label>
+                <label class="option"><input type="radio" name="q4" value="1"> justify-content</label>
+                <label class="option"><input type="radio" name="q4" value="2"> position</label>
+                <p class="bonne-reponse">✔ Réponse correcte : justify-content</p>
+            </div>
+
+            <div class="question" data-correct="2">
+                <h3>5. Quel langage rend une page web interactive ?</h3>
+                <label class="option"><input type="radio" name="q5" value="0"> HTML</label>
+                <label class="option"><input type="radio" name="q5" value="1"> CSS</label>
+                <label class="option"><input type="radio" name="q5" value="2"> JavaScript</label>
+                <p class="bonne-reponse">✔ Réponse correcte : JavaScript</p>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>6. Quelle fonction JavaScript affiche une alerte ?</h3>
+                <label class="option"><input type="radio" name="q6" value="0"> alert()</label>
+                <label class="option"><input type="radio" name="q6" value="1"> message()</label>
+                <label class="option"><input type="radio" name="q6" value="2"> print()</label>
+                <p class="bonne-reponse">✔ Réponse correcte : alert()</p>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>7. Quel attribut HTML est obligatoire pour une image ?</h3>
+                <label class="option"><input type="radio" name="q7" value="0"> src</label>
+                <label class="option"><input type="radio" name="q7" value="1"> href</label>
+                <label class="option"><input type="radio" name="q7" value="2"> link</label>
+                <p class="bonne-reponse">✔ Réponse correcte : src</p>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>8. Quel symbole est utilisé pour cibler une classe CSS ?</h3>
+                <label class="option"><input type="radio" name="q8" value="0"> .</label>
+                <label class="option"><input type="radio" name="q8" value="1"> #</label>
+                <label class="option"><input type="radio" name="q8" value="2"> *</label>
+                <p class="bonne-reponse">✔ Réponse correcte : .</p>
+            </div>
+
+            <div class="question" data-correct="1">
+                <h3>9. Comment déclare-t-on une variable en JavaScript ?</h3>
+                <label class="option"><input type="radio" name="q9" value="0"> int</label>
+                <label class="option"><input type="radio" name="q9" value="1"> let</label>
+                <label class="option"><input type="radio" name="q9" value="2"> varname</label>
+                <p class="bonne-reponse">✔ Réponse correcte : let</p>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>10. Quel événement JavaScript détecte un clic ?</h3>
+                <label class="option"><input type="radio" name="q10" value="0"> click</label>
+                <label class="option"><input type="radio" name="q10" value="1"> hover</label>
+                <label class="option"><input type="radio" name="q10" value="2"> load</label>
+                <p class="bonne-reponse">✔ Réponse correcte : click</p>
+            </div>
+
+            <button type="button" onclick="corrigerQuiz()">Valider</button>
+
+        </form>
+
+        <div id="resultat"></div>
+    </div>
+</section>
+</body>
+</html>
